@@ -52,6 +52,25 @@ entities:
             value: Color jump
           - dps_val: "10"
             value: Color marquee
+          - dps_val: "11"
+            value: Custom 1
+          - dps_val: "12"
+            value: Custom 2
+          - dps_val: "13"
+            value: Custom 3
+          - dps_val: "14"
+            value: Custom 4
+          - dps_val: "15"
+            value: Custom 5
+          - dps_val: "16"
+            value: Custom 6
+  - entity: switch
+    name: Ambient light follows time light
+    icon: "mdi:palette-swatch-variant"
+    dps:
+      - id: 139
+        name: switch
+        type: boolean
   - entity: select
     name: Time light mode
     icon: "mdi:clock-digital"
@@ -83,6 +102,18 @@ entities:
             value: Rainbow (bottom to top)
           - dps_val: "11"
             value: Rainbow (left to right)
+          - dps_val: "12"
+            value: Custom 1
+          - dps_val: "13"
+            value: Custom 2
+          - dps_val: "14"
+            value: Custom 3
+          - dps_val: "15"
+            value: Custom 4
+          - dps_val: "16"
+            value: Custom 5
+          - dps_val: "17"
+            value: Custom 6
   - entity: number
     name: Display brightness
     category: config
@@ -158,3 +189,21 @@ entities:
             value: Seconds
           - dps_val: Temp_Sec
             value: Temperature and seconds
+  - entity: switch
+    translation_key: alarm_x
+    translation_placeholders:
+      x: "1"
+    category: config
+    dps:
+      - id: 114
+        name: switch
+        type: boolean
+  - entity: switch
+    translation_key: alarm_x
+    translation_placeholders:
+      x: "2"
+    category: config
+    dps:
+      - id: 122
+        name: switch
+        type: boolean
